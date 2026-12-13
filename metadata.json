@@ -1,0 +1,6 @@
+{
+  "name": "Namma BBMP Truck Tracker",
+  "description": "Offline Bengaluru BBMP garbage truck loudspeaker jingle detector with active schedule timers, custom jingle matching, proximity radar, and waste segregation log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

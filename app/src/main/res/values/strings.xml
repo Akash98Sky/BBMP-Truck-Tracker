@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Namma BBMP Truck Tracker</string>
+    <string name="app_subtitle_bengaluru">Bengaluru Civic Acoustic Radar</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_radar">Radar</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_jingles">Jingles</string>
+    <string name="nav_log">Log</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_listening_name">BBMP Listening Service</string>
+    <string name="channel_listening_desc">Persistent low-priority indicator while listening for the BBMP truck jingle.</string>
+    <string name="channel_alert_normal_name">BBMP Truck Arrival Alerts</string>
+    <string name="channel_alert_normal_desc">High-priority alerts when the BBMP waste collection truck is detected nearby.</string>
+    <string name="channel_alert_wake_name">BBMP Wake &amp; Alarm Alerts</string>
+    <string name="channel_alert_wake_desc">Alarm-priority alerts that can bypass silent mode during your morning window.</string>
+
+    <!-- Notification Actions & Messages -->
+    <string name="notif_listening_title">Listening for BBMP Truck</string>
+    <string name="notif_listening_body_pa">Spectral PA detector active • Monitoring 300–3,400 Hz</string>
+    <string name="notif_listening_body_custom">Matching custom jingle • Live acoustic radar active</string>
+    <string name="notif_action_stop">Stop Listening</string>
+    <string name="notif_action_mark_collected">Mark Collected</string>
+    <string name="notif_action_dismiss">Dismiss</string>
+    <string name="notif_alert_title">BBMP Truck Nearby!</string>
+    <string name="notif_alert_body_format">%1$s • %2$d%% match (%3$s)</string>
+
+    <!-- Permissions & Battery -->
+    <string name="perm_mic_title">Microphone Permission Needed</string>
+    <string name="perm_mic_rationale">Namma BBMP Truck Tracker analyzes live audio strictly on your device to recognize the BBMP loudspeaker jingle. No audio is ever uploaded or stored unless you record a custom jingle sample.</string>
+    <string name="perm_notif_title">Notification Permission</string>
+    <string name="perm_notif_rationale">Allow notifications so you receive immediate high-priority alerts when the garbage collection truck approaches your gate.</string>
+    <string name="perm_exact_alarm_title">Exact Alarm Access</string>
+    <string name="perm_exact_alarm_rationale">Exact alarms let the app start listening precisely at your morning From time (e.g. 6:30 AM) even when the phone is asleep. Without it, Android may delay the start slightly using WorkManager fallback.</string>
+    <string name="battery_guide_title">Keep Morning Listening Reliable</string>
+    <string name="battery_guide_body">Some Android devices pause background microphone services to save battery. Setting Namma BBMP Truck Tracker to Unrestricted ensures uninterrupted detection during your active window.</string>
+
+    <!-- Waste Segregation -->
+    <string name="waste_wet_title">Wet Waste</string>
+    <string name="waste_wet_desc">Alternate Days • Kitchen peels, cooked food, flowers (Green Bin)</string>
+    <string name="waste_dry_title">Dry Waste</string>
+    <string name="waste_dry_desc">Alternate Days • Clean plastic, paper, cardboard, metal (Blue Bin)</string>
+</resources>
